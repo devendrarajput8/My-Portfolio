@@ -1,0 +1,21 @@
+{
+  "name": "Devendra Kumar | AI/ML Developer Portfolio",
+  "short_name": "Devendra Kumar",
+  "description": "AI/ML Developer and Aspiring Machine Learning Engineer portfolio",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080B14",
+  "theme_color": "#8B5CF6",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/branding/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["portfolio", "technology", "developer"],
+  "lang": "en",
+  "dir": "ltr"
+}
